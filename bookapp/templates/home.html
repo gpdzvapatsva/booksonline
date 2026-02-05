@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Greetings Coders</h1>
+<ul>
+{% for books in books %}
+<li>{{books.title}}</li>
+<li>{{books.author}}</li>
+<li>{{books.price}}</li>
+<li>{{books.genre}}</li>
+<li>{{books.stock}}</li>
+    <li>{{"==================="}}</li>
+    {% endfor%}
+</ul>
+</body>
+</html>
